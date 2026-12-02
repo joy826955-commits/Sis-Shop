@@ -1,0 +1,8 @@
+{
+  "name": "sis-shop-multiuser",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "firebase-admin": "^12.7.0"
+  }
+}
